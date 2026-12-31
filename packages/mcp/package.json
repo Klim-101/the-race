@@ -20,7 +20,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "@the-race/engine": "0.0.0",
     "@the-race/news": "0.0.0",
     "@the-race/saves": "0.0.0",
